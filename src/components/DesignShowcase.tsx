@@ -6,9 +6,25 @@ import { Card } from "@/components/ui/card";
 import festive1 from "@/assets/festive-1.jpg";
 import festive2 from "@/assets/festive-2.jpg";
 import idcard1 from "@/assets/idcard-1.jpg";
+import idcard2 from "@/assets/idcard-2.jpg";
 import logo1 from "@/assets/logo-1.jpg";
+import logo2 from "@/assets/logo-2.jpg";
 import poster1 from "@/assets/poster-1.jpg";
+import poster2 from "@/assets/poster-2.jpg";
 import teamPost1 from "@/assets/team-post-1.jpg";
+
+import certificate1 from "@/assets/certificate-1.jpg";
+import certificate2 from "@/assets/certificate-2.jpg";
+import certificate3 from "@/assets/certificate-3.jpg";
+import certificateBronze from "@/assets/certificate-bronze.jpg";
+import certificateGold from "@/assets/certificate-gold.jpg";
+import certificateSilver from "@/assets/certificate-silver.jpg";
+
+import banner1 from "@/assets/banner-1.jpg";
+import banner2 from "@/assets/banner-2.jpg";
+
+import menu1 from "@/assets/menu-1.jpg";
+import menu2 from "@/assets/menu-2.jpg";
 
 interface Design {
   id: number;
@@ -26,24 +42,72 @@ const designs: Design[] = [
   },
   {
     id: 2,
-    title: "Christmas Greeting",
+    title: "Holi Festival Post",
     category: "Festive Posts",
     image: festive2,
   },
-  { id: 3, title: "Corporate ID Card", category: "ID Cards", image: idcard1 },
-  { id: 4, title: "Agency Logo", category: "Logos", image: logo1 },
+  { id: 3, title: "Club ID Card", category: "ID Cards", image: idcard1 },
+  { id: 4, title: "Coorporate ID Card", category: "ID Cards", image: idcard2 },
+  { id: 5, title: "Agency Logo", category: "Logos", image: logo1 },
+  { id: 6, title: "Personal Logo", category: "Logos", image: logo2 },
   {
-    id: 5,
-    title: "Music Festival Poster",
+    id: 7,
+    title: "Technical Event Poster",
     category: "Event Posters",
     image: poster1,
   },
   {
-    id: 6,
+    id: 8,
+    title: "Non Technical Event Poster",
+    category: "Event Posters",
+    image: poster2,
+  },
+  {
+    id: 9,
     title: "Team Introduction",
     category: "Team Posts",
     image: teamPost1,
   },
+  {
+    id: 10,
+    title: "Certificate 1",
+    category: "Certificates",
+    image: certificate1,
+  },
+  {
+    id: 11,
+    title: "Certificate 2",
+    category: "Certificates",
+    image: certificate2,
+  },
+  {
+    id: 12,
+    title: "Certificate 3",
+    category: "Certificates",
+    image: certificate3,
+  },
+  {
+    id: 13,
+    title: "Certificate Gold",
+    category: "Certificates",
+    image: certificateGold,
+  },
+  {
+    id: 14,
+    title: "Certificate Silver",
+    category: "Certificates",
+    image: certificateSilver,
+  },
+  {
+    id: 15,
+    title: "Certificate Bronze",
+    category: "Certificates",
+    image: certificateBronze,
+  },
+  { id: 16, title: "Tree Plantation", category: "Banners", image: banner1 },
+  { id: 17, title: "Blood Donation", category: "Banners", image: banner2 },
+  { id: 18, title: "Menu 1", category: "Menus", image: menu1 },
+  { id: 19, title: "Menu 2", category: "Menus", image: menu2 },
 ];
 
 const categories = [
@@ -53,6 +117,9 @@ const categories = [
   "Logos",
   "Event Posters",
   "Team Posts",
+  "Certificates",
+  "Banners",
+  "Menus",
 ];
 
 const DesignShowcase = () => {
